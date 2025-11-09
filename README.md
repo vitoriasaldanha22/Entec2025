@@ -1,4 +1,4 @@
-# [NOME DO SEU PROJETO AQUI] - Sistema de Irrigação Inteligente & Diagnóstico Agrícola via IA
+# [PlantAI] - Sistema de Irrigação Inteligente & Diagnóstico Agrícola via IA
 <img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/03b4feba-026a-402c-906f-e6c5f5174d04" />
 
 
